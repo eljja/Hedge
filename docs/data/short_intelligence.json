@@ -306,8 +306,8 @@
     "apply_factor": 1.0,
     "rating": "CONFIRMED",
     "vectors": [
-      "News / Letter",
-      "13F-HR PUT"
+      "13F-HR PUT",
+      "News / Letter"
     ],
     "squeeze_risk": "LOW",
     "thesis": "Active institutional 13F PUT & multi-vector short across 13 funds ($21,290M effective notional)",
