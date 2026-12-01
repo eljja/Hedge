@@ -13861,9 +13861,9 @@
       "thesis": "Net directional 13F PUT short position ($659M notional disclosed in SEC filing)"
     },
     {
-      "ticker": "GSG",
-      "name": "iShares S&P GSCI Commodity-Indexed Trust",
-      "sector": "Index",
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "sector": "Financials",
       "weight": 0.01761,
       "confidence": 94.0,
       "rating": "CONFIRMED",
@@ -13922,9 +13922,9 @@
       "thesis": "Credit spread-widening macro hedge & distressed debt portfolio tail protection"
     },
     {
-      "ticker": "GSG",
-      "name": "iShares S&P GSCI Commodity-Indexed Trust",
-      "sector": "Index",
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "sector": "Financials",
       "weight": 0.01308,
       "confidence": 78.0,
       "rating": "MODERATE",
@@ -13940,74 +13940,6 @@
         "SEC 13F-HR"
       ],
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
-    },
-    {
-      "ticker": "SMCI",
-      "name": "Super Micro Computer",
-      "sector": "Information Technology",
-      "weight": 0.01211,
-      "confidence": 88.2,
-      "rating": "HIGH",
-      "prob_tier": "T2 • 75%",
-      "apply_factor": 0.75,
-      "type": "SHORT",
-      "instrument": "EQUITY SHORT",
-      "putCall": null,
-      "raw_value_m": 431.3,
-      "value_m": 323.5,
-      "signals": [
-        "News / Letter",
-        "Network (7 peers)",
-        "Strategy Overlay",
-        "FINRA SI 18.9%"
-      ],
-      "thesis": "Fundamental equity pods: AI hardware governance & margin short",
-      "source": "Multi-Vector Inference"
-    },
-    {
-      "ticker": "KSS",
-      "name": "Kohl's Corp",
-      "sector": "Consumer Discretionary",
-      "weight": 0.01183,
-      "confidence": 86.2,
-      "rating": "HIGH",
-      "prob_tier": "T2 • 75%",
-      "apply_factor": 0.75,
-      "type": "SHORT",
-      "instrument": "EQUITY SHORT",
-      "putCall": null,
-      "raw_value_m": 421.5,
-      "value_m": 316.1,
-      "signals": [
-        "News / Letter",
-        "Network (5 peers)",
-        "FINRA SI 24.5%",
-        "Reg SHO FTD"
-      ],
-      "thesis": "Consumer pods: department store secular decline short",
-      "source": "Multi-Vector Inference"
-    },
-    {
-      "ticker": "XBI",
-      "name": "SPDR S&P Biotech ETF",
-      "sector": "Health Care",
-      "weight": 0.01163,
-      "confidence": 84.7,
-      "rating": "HIGH",
-      "prob_tier": "T2 • 75%",
-      "apply_factor": 0.75,
-      "type": "SHORT",
-      "instrument": "FUTURES / SWAP",
-      "putCall": null,
-      "raw_value_m": 414.2,
-      "value_m": 310.6,
-      "signals": [
-        "News / Letter",
-        "Strategy Overlay",
-        "FINRA SI 19.2%"
-      ],
-      "thesis": "Healthcare pods: biotech sector factor neutralization",
-      "source": "Multi-Vector Inference"
     },
     {
       "ticker": "MSFT",
@@ -14028,6 +13960,97 @@
         "SEC 13F-HR"
       ],
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro Computer",
+      "sector": "Information Technology",
+      "weight": 0.01015,
+      "confidence": 88.2,
+      "rating": "HIGH",
+      "prob_tier": "T2 • 75%",
+      "apply_factor": 0.75,
+      "type": "SHORT",
+      "instrument": "EQUITY SHORT",
+      "putCall": null,
+      "raw_value_m": 361.6,
+      "value_m": 271.2,
+      "signals": [
+        "News / Letter",
+        "Network (7 peers)",
+        "Strategy Overlay",
+        "FINRA SI 18.9%"
+      ],
+      "thesis": "Fundamental equity pods: AI hardware governance & margin short",
+      "source": "Multi-Vector Inference"
+    },
+    {
+      "ticker": "KSS",
+      "name": "Kohl's Corp",
+      "sector": "Consumer Discretionary",
+      "weight": 0.00992,
+      "confidence": 86.2,
+      "rating": "HIGH",
+      "prob_tier": "T2 • 75%",
+      "apply_factor": 0.75,
+      "type": "SHORT",
+      "instrument": "EQUITY SHORT",
+      "putCall": null,
+      "raw_value_m": 353.4,
+      "value_m": 265.1,
+      "signals": [
+        "News / Letter",
+        "Network (5 peers)",
+        "FINRA SI 24.5%",
+        "Reg SHO FTD"
+      ],
+      "thesis": "Consumer pods: department store secular decline short",
+      "source": "Multi-Vector Inference"
+    },
+    {
+      "ticker": "XBI",
+      "name": "SPDR S&P Biotech ETF",
+      "sector": "Health Care",
+      "weight": 0.00975,
+      "confidence": 84.7,
+      "rating": "HIGH",
+      "prob_tier": "T2 • 75%",
+      "apply_factor": 0.75,
+      "type": "SHORT",
+      "instrument": "FUTURES / SWAP",
+      "putCall": null,
+      "raw_value_m": 347.3,
+      "value_m": 260.4,
+      "signals": [
+        "News / Letter",
+        "Strategy Overlay",
+        "FINRA SI 19.2%"
+      ],
+      "thesis": "Healthcare pods: biotech sector factor neutralization",
+      "source": "Multi-Vector Inference"
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy (MicroStrategy)",
+      "sector": "Information Technology",
+      "weight": 0.00968,
+      "confidence": 89.4,
+      "rating": "HIGH",
+      "prob_tier": "T2 • 75%",
+      "apply_factor": 0.75,
+      "type": "SHORT",
+      "instrument": "PAIR SHORT",
+      "putCall": null,
+      "raw_value_m": 344.9,
+      "value_m": 258.7,
+      "signals": [
+        "Pair vs IBIT (1.3%)",
+        "Network (3 peers)",
+        "Strategy Overlay",
+        "FINRA SI 15.2%"
+      ],
+      "thesis": "Crypto basis pair: Long spot Bitcoin ETF (IBIT) vs. Short MicroStrategy (MSTR) NAV premium (paired against 1.3% 13F long in IBIT)",
+      "source": "Multi-Vector Inference"
     },
     {
       "ticker": "ARKB",
@@ -14210,51 +14233,6 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "IWM",
-      "name": "iShares Russell 2000 ETF",
-      "sector": "Index",
-      "weight": 0.00579,
-      "confidence": 75.3,
-      "rating": "MODERATE",
-      "prob_tier": "T3 • 50%",
-      "apply_factor": 0.5,
-      "type": "SHORT",
-      "instrument": "FUTURES / SWAP",
-      "putCall": null,
-      "raw_value_m": 309.3,
-      "value_m": 154.7,
-      "signals": [
-        "Network (14 peers)",
-        "Strategy Overlay",
-        "FINRA SI 18.5%"
-      ],
-      "thesis": "GNN co-holding network propagation: 14 peer hedge funds hold convergent short/PUT positions",
-      "source": "Multi-Vector Inference"
-    },
-    {
-      "ticker": "MPW",
-      "name": "Medical Properties Trust",
-      "sector": "Real Estate",
-      "weight": 0.00559,
-      "confidence": 72.7,
-      "rating": "MODERATE",
-      "prob_tier": "T3 • 50%",
-      "apply_factor": 0.5,
-      "type": "SHORT",
-      "instrument": "EQUITY SHORT",
-      "putCall": null,
-      "raw_value_m": 298.6,
-      "value_m": 149.3,
-      "signals": [
-        "Network (5 peers)",
-        "FINRA SI 28.6%",
-        "Reg SHO FTD",
-        "SEC Scrutiny"
-      ],
-      "thesis": "GNN co-holding network propagation: 5 peer hedge funds hold convergent short/PUT positions",
-      "source": "Multi-Vector Inference"
-    },
-    {
       "ticker": "TSLA",
       "name": "Tesla Inc",
       "sector": "Consumer Discretionary",
@@ -14415,6 +14393,51 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
+      "ticker": "IWM",
+      "name": "iShares Russell 2000 ETF",
+      "sector": "Index",
+      "weight": 0.00485,
+      "confidence": 75.3,
+      "rating": "MODERATE",
+      "prob_tier": "T3 • 50%",
+      "apply_factor": 0.5,
+      "type": "SHORT",
+      "instrument": "FUTURES / SWAP",
+      "putCall": null,
+      "raw_value_m": 259.3,
+      "value_m": 129.7,
+      "signals": [
+        "Network (14 peers)",
+        "Strategy Overlay",
+        "FINRA SI 18.5%"
+      ],
+      "thesis": "GNN co-holding network propagation: 14 peer hedge funds hold convergent short/PUT positions",
+      "source": "Multi-Vector Inference"
+    },
+    {
+      "ticker": "MPW",
+      "name": "Medical Properties Trust",
+      "sector": "Real Estate",
+      "weight": 0.00469,
+      "confidence": 72.7,
+      "rating": "MODERATE",
+      "prob_tier": "T3 • 50%",
+      "apply_factor": 0.5,
+      "type": "SHORT",
+      "instrument": "EQUITY SHORT",
+      "putCall": null,
+      "raw_value_m": 250.4,
+      "value_m": 125.2,
+      "signals": [
+        "Network (5 peers)",
+        "FINRA SI 28.6%",
+        "Reg SHO FTD",
+        "SEC Scrutiny"
+      ],
+      "thesis": "GNN co-holding network propagation: 5 peer hedge funds hold convergent short/PUT positions",
+      "source": "Multi-Vector Inference"
+    },
+    {
       "ticker": "EFA",
       "name": "iShares MSCI EAFE ETF",
       "sector": "International",
@@ -14538,7 +14561,7 @@
       "ticker": "INTC",
       "name": "Intel Corp",
       "sector": "Information Technology",
-      "weight": 0.00243,
+      "weight": 0.00203,
       "confidence": 63.1,
       "rating": "LOW",
       "prob_tier": "T4 • 25%",
@@ -14546,8 +14569,8 @@
       "type": "SHORT",
       "instrument": "EQUITY SHORT",
       "putCall": null,
-      "raw_value_m": 259.2,
-      "value_m": 64.8,
+      "raw_value_m": 217.3,
+      "value_m": 54.3,
       "signals": [
         "Network (8 peers)"
       ],
@@ -15522,9 +15545,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "GSG",
-      "name": "iShares S&P GSCI Commodity-Indexed Trust",
-      "sector": "Index",
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "sector": "Financials",
       "weight": 0.00999,
       "confidence": 78.0,
       "rating": "MODERATE",
@@ -17189,11 +17212,11 @@
       "thesis": "Small-cap floating-rate debt & unprofitable benchmark short vs. high-quality large-cap longs"
     },
     {
-      "ticker": "GSG",
-      "name": "iShares S&P GSCI Commodity-Indexed Trust",
-      "sector": "Index",
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "sector": "Financials",
       "weight": 0.0013,
-      "confidence": 94.0,
+      "confidence": 91.0,
       "rating": "CONFIRMED",
       "type": "SHORT",
       "instrument": "13F PUT",
@@ -17206,7 +17229,7 @@
       "signals": [
         "13F-HR PUT"
       ],
-      "thesis": "Net directional 13F PUT short position ($25M notional disclosed in SEC filing)"
+      "thesis": "Disclosed 13F PUT collar / downside convexity overlay against $298M long equity stake"
     },
     {
       "ticker": "IYR",
@@ -17335,7 +17358,7 @@
       "ticker": "MSTR",
       "name": "Strategy (MicroStrategy)",
       "sector": "Information Technology",
-      "weight": 0.01675,
+      "weight": 0.0168,
       "confidence": 89.4,
       "rating": "HIGH",
       "prob_tier": "T2 • 75%",
@@ -17343,8 +17366,8 @@
       "type": "SHORT",
       "instrument": "EQUITY SHORT",
       "putCall": null,
-      "raw_value_m": 401.7,
-      "value_m": 301.3,
+      "raw_value_m": 403.0,
+      "value_m": 302.2,
       "signals": [
         "News / Letter",
         "Network (3 peers)",
@@ -17358,7 +17381,7 @@
       "ticker": "RIVN",
       "name": "Rivian Automotive",
       "sector": "Consumer Discretionary",
-      "weight": 0.01637,
+      "weight": 0.01642,
       "confidence": 87.4,
       "rating": "HIGH",
       "prob_tier": "T2 • 75%",
@@ -17366,8 +17389,8 @@
       "type": "SHORT",
       "instrument": "EQUITY SHORT",
       "putCall": null,
-      "raw_value_m": 392.7,
-      "value_m": 294.5,
+      "raw_value_m": 394.0,
+      "value_m": 295.5,
       "signals": [
         "News / Letter",
         "Network (6 peers)",
@@ -17380,7 +17403,7 @@
       "ticker": "KRE",
       "name": "SPDR S&P Regional Banking ETF",
       "sector": "Financials",
-      "weight": 0.01601,
+      "weight": 0.01606,
       "confidence": 85.5,
       "rating": "HIGH",
       "prob_tier": "T2 • 75%",
@@ -17388,8 +17411,8 @@
       "type": "SHORT",
       "instrument": "FUTURES / SWAP",
       "putCall": null,
-      "raw_value_m": 384.2,
-      "value_m": 288.1,
+      "raw_value_m": 385.4,
+      "value_m": 289.0,
       "signals": [
         "News / Letter",
         "Network (3 peers)",
@@ -17562,7 +17585,7 @@
       "ticker": "SMCI",
       "name": "Super Micro Computer",
       "sector": "Information Technology",
-      "weight": 0.00798,
+      "weight": 0.00801,
       "confidence": 76.1,
       "rating": "MODERATE",
       "prob_tier": "T3 • 50%",
@@ -17570,8 +17593,8 @@
       "type": "SHORT",
       "instrument": "EQUITY SHORT",
       "putCall": null,
-      "raw_value_m": 287.2,
-      "value_m": 143.6,
+      "raw_value_m": 288.1,
+      "value_m": 144.1,
       "signals": [
         "Network (7 peers)",
         "Strategy Overlay",
@@ -17585,7 +17608,7 @@
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
       "sector": "Index",
-      "weight": 0.0079,
+      "weight": 0.00793,
       "confidence": 75.3,
       "rating": "MODERATE",
       "prob_tier": "T3 • 50%",
@@ -17593,8 +17616,8 @@
       "type": "SHORT",
       "instrument": "FUTURES / SWAP",
       "putCall": null,
-      "raw_value_m": 284.2,
-      "value_m": 142.1,
+      "raw_value_m": 285.1,
+      "value_m": 142.6,
       "signals": [
         "Network (14 peers)",
         "Strategy Overlay",
@@ -17869,7 +17892,7 @@
       "ticker": "INTC",
       "name": "Intel Corp",
       "sector": "Information Technology",
-      "weight": 0.00331,
+      "weight": 0.00332,
       "confidence": 63.1,
       "rating": "LOW",
       "prob_tier": "T4 • 25%",
@@ -17877,33 +17900,13 @@
       "type": "SHORT",
       "instrument": "EQUITY SHORT",
       "putCall": null,
-      "raw_value_m": 238.2,
-      "value_m": 59.5,
+      "raw_value_m": 238.9,
+      "value_m": 59.7,
       "signals": [
         "Network (8 peers)"
       ],
       "thesis": "GNN co-holding network propagation: 8 peer hedge funds hold convergent short/PUT positions",
       "source": "Multi-Vector Inference"
-    },
-    {
-      "ticker": "GSG",
-      "name": "iShares S&P GSCI Commodity-Indexed Trust",
-      "sector": "Index",
-      "weight": 0.00292,
-      "confidence": 94.0,
-      "rating": "CONFIRMED",
-      "type": "SHORT",
-      "instrument": "13F PUT",
-      "putCall": "PUT",
-      "value_m": 52.6,
-      "source": "13F-HR",
-      "prob_tier": "T1 • 100%",
-      "apply_factor": 1.0,
-      "raw_value_m": 52.6,
-      "signals": [
-        "13F-HR PUT"
-      ],
-      "thesis": "Net directional 13F PUT short position ($53M notional disclosed in SEC filing)"
     },
     {
       "ticker": "MDT",
@@ -18004,6 +18007,26 @@
         "13F-HR PUT"
       ],
       "thesis": "Net directional 13F PUT short position ($41M notional disclosed in SEC filing)"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corp",
+      "sector": "Information Technology",
+      "weight": 0.00221,
+      "confidence": 94.0,
+      "rating": "CONFIRMED",
+      "type": "SHORT",
+      "instrument": "13F PUT",
+      "putCall": "PUT",
+      "value_m": 39.8,
+      "source": "13F-HR",
+      "prob_tier": "T1 • 100%",
+      "apply_factor": 1.0,
+      "raw_value_m": 39.8,
+      "signals": [
+        "13F-HR PUT"
+      ],
+      "thesis": "Net directional 13F PUT short position ($40M notional disclosed in SEC filing)"
     }
   ],
   "lone_pine": [
@@ -23109,9 +23132,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "GSG",
-      "name": "iShares S&P GSCI Commodity-Indexed Trust",
-      "sector": "Index",
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "sector": "Financials",
       "weight": 0.05092,
       "confidence": 95.0,
       "rating": "CONFIRMED",
@@ -26852,9 +26875,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "GSG",
-      "name": "iShares S&P GSCI Commodity-Indexed Trust",
-      "sector": "Index",
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "sector": "Financials",
       "weight": 0.02814,
       "confidence": 88.0,
       "rating": "HIGH",

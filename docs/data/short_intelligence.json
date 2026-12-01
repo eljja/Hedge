@@ -29,7 +29,7 @@
     ],
     "inferred_funds_count": 22,
     "total_short_funds": 33,
-    "total_short_m": 39999.2,
+    "total_short_m": 39974.7,
     "top_short_funds": [
       "Millennium Management",
       "Tudor Investment Corp",
@@ -175,7 +175,7 @@
     ],
     "inferred_funds_count": 4,
     "total_short_funds": 6,
-    "total_short_m": 1280.6,
+    "total_short_m": 1281.6,
     "top_short_funds": [
       "Millennium Management",
       "Verition Fund Management",
@@ -306,8 +306,8 @@
     "apply_factor": 1.0,
     "rating": "CONFIRMED",
     "vectors": [
-      "13F-HR PUT",
-      "News / Letter"
+      "News / Letter",
+      "13F-HR PUT"
     ],
     "squeeze_risk": "LOW",
     "thesis": "Active institutional 13F PUT & multi-vector short across 13 funds ($21,290M effective notional)",
@@ -358,7 +358,7 @@
     ],
     "inferred_funds_count": 22,
     "total_short_funds": 26,
-    "total_short_m": 19486.1,
+    "total_short_m": 19475.8,
     "top_short_funds": [
       "Coatue Management",
       "Renaissance Technologies",
@@ -705,7 +705,7 @@
     "put_top_funds": [],
     "inferred_funds_count": 26,
     "total_short_funds": 26,
-    "total_short_m": 15416.3,
+    "total_short_m": 15365.3,
     "top_short_funds": [
       "Marshall Wace",
       "D1 Capital Partners",
@@ -775,7 +775,7 @@
     ],
     "inferred_funds_count": 14,
     "total_short_funds": 15,
-    "total_short_m": 8700.6,
+    "total_short_m": 8648.8,
     "top_short_funds": [
       "Citadel Advisors",
       "D.E. Shaw & Co.",
@@ -843,7 +843,7 @@
     "put_top_funds": [],
     "inferred_funds_count": 15,
     "total_short_funds": 15,
-    "total_short_m": 7670.7,
+    "total_short_m": 7646.6,
     "top_short_funds": [
       "Marshall Wace",
       "Citadel Advisors",
@@ -1276,14 +1276,14 @@
     "put_funds_count": 0,
     "put_total_m": 0,
     "put_top_funds": [],
-    "inferred_funds_count": 6,
-    "total_short_funds": 6,
-    "total_short_m": 1191.3,
+    "inferred_funds_count": 7,
+    "total_short_funds": 7,
+    "total_short_m": 1450.9,
     "top_short_funds": [
       "Verition Fund Management",
+      "Schonfeld Strategic Advisors",
       "Magnetar Financial",
-      "ExodusPoint Capital",
-      "Winton Group"
+      "ExodusPoint Capital"
     ]
   },
   {
@@ -1312,7 +1312,7 @@
     "put_top_funds": [],
     "inferred_funds_count": 3,
     "total_short_funds": 3,
-    "total_short_m": 2316.6,
+    "total_short_m": 2317.5,
     "top_short_funds": [
       "Cerberus Capital",
       "Viking Global Investors",
@@ -1345,7 +1345,7 @@
     "put_top_funds": [],
     "inferred_funds_count": 1,
     "total_short_funds": 1,
-    "total_short_m": 310.6,
+    "total_short_m": 260.4,
     "top_short_funds": [
       "Schonfeld Strategic Advisors"
     ]
