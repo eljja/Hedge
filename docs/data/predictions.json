@@ -13861,9 +13861,9 @@
       "thesis": "Net directional 13F PUT short position ($659M notional disclosed in SEC filing)"
     },
     {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": "Index",
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "sector": "Commodities",
       "weight": 0.01761,
       "confidence": 94.0,
       "rating": "CONFIRMED",
@@ -13922,9 +13922,9 @@
       "thesis": "Credit spread-widening macro hedge & distressed debt portfolio tail protection"
     },
     {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": "Index",
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "sector": "Commodities",
       "weight": 0.01308,
       "confidence": 78.0,
       "rating": "MODERATE",
@@ -14030,7 +14030,7 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "ARKB",
+      "ticker": "TBIT",
       "name": "Ark 21Shares Bitcoin ETF",
       "sector": "Index",
       "weight": 0.00907,
@@ -15522,9 +15522,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": "Index",
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "sector": "Commodities",
       "weight": 0.00999,
       "confidence": 78.0,
       "rating": "MODERATE",
@@ -17189,9 +17189,9 @@
       "thesis": "Small-cap floating-rate debt & unprofitable benchmark short vs. high-quality large-cap longs"
     },
     {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": "Index",
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "sector": "Commodities",
       "weight": 0.0013,
       "confidence": 94.0,
       "rating": "CONFIRMED",
@@ -17886,9 +17886,9 @@
       "source": "Multi-Vector Inference"
     },
     {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": "Index",
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "sector": "Commodities",
       "weight": 0.00292,
       "confidence": 94.0,
       "rating": "CONFIRMED",
@@ -21250,8 +21250,8 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "TECH",
-      "name": "BIO-TECHNE Corp",
+      "ticker": "BIOT",
+      "name": "Bio-techne Corp",
       "sector": "Other",
       "weight": 0.00541,
       "confidence": 78.0,
@@ -23109,9 +23109,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": "Index",
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "sector": "Commodities",
       "weight": 0.05092,
       "confidence": 95.0,
       "rating": "CONFIRMED",
@@ -26852,9 +26852,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "ETHA",
-      "name": "iShares Ethereum Trust ETF",
-      "sector": "Index",
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "sector": "Commodities",
       "weight": 0.02814,
       "confidence": 88.0,
       "rating": "HIGH",
@@ -28814,8 +28814,8 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "TECH",
-      "name": "BIO-TECHNE Corp",
+      "ticker": "BIOT",
+      "name": "Bio-techne Corp",
       "sector": "Other",
       "weight": 0.01163,
       "confidence": 78.0,
