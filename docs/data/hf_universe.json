@@ -394,9 +394,9 @@
     "data_source": "SEC 13F-HR",
     "sec_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001665241&type=13F&dateb=&owner=include&count=10",
     "top_long_m": 5279.7,
-    "top_short_m": 4745.2,
-    "net_exposure_pct": 2.0,
-    "short_positions_count": 20
+    "top_short_m": 4790.8,
+    "net_exposure_pct": 1.8,
+    "short_positions_count": 21
   },
   {
     "id": "farallon",
@@ -489,7 +489,7 @@
     "data_source": "SEC 13F-HR",
     "sec_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001454027&type=13F&dateb=&owner=include&count=10",
     "top_long_m": 4824.1,
-    "top_short_m": 2434.5,
+    "top_short_m": 2425.7,
     "net_exposure_pct": 13.3,
     "short_positions_count": 18
   },
