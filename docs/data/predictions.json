@@ -9783,28 +9783,6 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "IWM",
-      "name": "iShares Russell 2000 ETF",
-      "sector": "Index",
-      "weight": 0.01187,
-      "confidence": 75.3,
-      "rating": "MODERATE",
-      "prob_tier": "T3 • 50%",
-      "apply_factor": 0.5,
-      "type": "SHORT",
-      "instrument": "FUTURES / SWAP",
-      "putCall": null,
-      "raw_value_m": 1381.3,
-      "value_m": 690.7,
-      "signals": [
-        "Network (11 peers)",
-        "Strategy Overlay",
-        "FINRA SI 18.5%"
-      ],
-      "thesis": "GNN co-holding network propagation: 11 peer hedge funds hold convergent short/PUT positions",
-      "source": "Multi-Vector Inference"
-    },
-    {
       "ticker": "HYG",
       "name": "iShares iBoxx High Yield ETF",
       "sector": "Fixed Income",
@@ -9822,6 +9800,28 @@
         "Network (11 peers)",
         "Strategy Overlay",
         "FINRA SI 22.4%"
+      ],
+      "thesis": "GNN co-holding network propagation: 11 peer hedge funds hold convergent short/PUT positions",
+      "source": "Multi-Vector Inference"
+    },
+    {
+      "ticker": "IWM",
+      "name": "iShares Russell 2000 ETF",
+      "sector": "Index",
+      "weight": 0.01187,
+      "confidence": 75.3,
+      "rating": "MODERATE",
+      "prob_tier": "T3 • 50%",
+      "apply_factor": 0.5,
+      "type": "SHORT",
+      "instrument": "FUTURES / SWAP",
+      "putCall": null,
+      "raw_value_m": 1381.3,
+      "value_m": 690.7,
+      "signals": [
+        "Network (11 peers)",
+        "Strategy Overlay",
+        "FINRA SI 18.5%"
       ],
       "thesis": "GNN co-holding network propagation: 11 peer hedge funds hold convergent short/PUT positions",
       "source": "Multi-Vector Inference"
