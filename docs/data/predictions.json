@@ -13861,9 +13861,9 @@
       "thesis": "Net directional 13F PUT short position ($659M notional disclosed in SEC filing)"
     },
     {
-      "ticker": "BITA",
-      "name": "iShares Bitcoin Premium Income ETF",
-      "sector": "Index",
+      "ticker": "IAU",
+      "name": "Ishares Gold Trust",
+      "sector": "Commodities",
       "weight": 0.01761,
       "confidence": 94.0,
       "rating": "CONFIRMED",
@@ -13922,9 +13922,9 @@
       "thesis": "Credit spread-widening macro hedge & distressed debt portfolio tail protection"
     },
     {
-      "ticker": "BITA",
-      "name": "iShares Bitcoin Premium Income ETF",
-      "sector": "Index",
+      "ticker": "IAU",
+      "name": "Ishares Gold Trust",
+      "sector": "Commodities",
       "weight": 0.01308,
       "confidence": 78.0,
       "rating": "MODERATE",
@@ -15522,9 +15522,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "BITA",
-      "name": "iShares Bitcoin Premium Income ETF",
-      "sector": "Index",
+      "ticker": "IAU",
+      "name": "Ishares Gold Trust",
+      "sector": "Commodities",
       "weight": 0.00999,
       "confidence": 78.0,
       "rating": "MODERATE",
@@ -17189,9 +17189,9 @@
       "thesis": "Small-cap floating-rate debt & unprofitable benchmark short vs. high-quality large-cap longs"
     },
     {
-      "ticker": "BITA",
-      "name": "iShares Bitcoin Premium Income ETF",
-      "sector": "Index",
+      "ticker": "IAU",
+      "name": "Ishares Gold Trust",
+      "sector": "Commodities",
       "weight": 0.0013,
       "confidence": 94.0,
       "rating": "CONFIRMED",
@@ -17886,9 +17886,9 @@
       "source": "Multi-Vector Inference"
     },
     {
-      "ticker": "BITA",
-      "name": "iShares Bitcoin Premium Income ETF",
-      "sector": "Index",
+      "ticker": "IAU",
+      "name": "Ishares Gold Trust",
+      "sector": "Commodities",
       "weight": 0.00292,
       "confidence": 94.0,
       "rating": "CONFIRMED",
@@ -23109,9 +23109,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "BITA",
-      "name": "iShares Bitcoin Premium Income ETF",
-      "sector": "Index",
+      "ticker": "IAU",
+      "name": "Ishares Gold Trust",
+      "sector": "Commodities",
       "weight": 0.05092,
       "confidence": 95.0,
       "rating": "CONFIRMED",
@@ -26852,9 +26852,9 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "BITA",
-      "name": "iShares Bitcoin Premium Income ETF",
-      "sector": "Index",
+      "ticker": "IAU",
+      "name": "Ishares Gold Trust",
+      "sector": "Commodities",
       "weight": 0.02814,
       "confidence": 88.0,
       "rating": "HIGH",
