@@ -9783,28 +9783,6 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "HYG",
-      "name": "iShares iBoxx High Yield ETF",
-      "sector": "Fixed Income",
-      "weight": 0.01187,
-      "confidence": 75.3,
-      "rating": "MODERATE",
-      "prob_tier": "T3 • 50%",
-      "apply_factor": 0.5,
-      "type": "SHORT",
-      "instrument": "FUTURES / SWAP",
-      "putCall": null,
-      "raw_value_m": 1381.3,
-      "value_m": 690.7,
-      "signals": [
-        "Network (11 peers)",
-        "Strategy Overlay",
-        "FINRA SI 22.4%"
-      ],
-      "thesis": "GNN co-holding network propagation: 11 peer hedge funds hold convergent short/PUT positions",
-      "source": "Multi-Vector Inference"
-    },
-    {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
       "sector": "Index",
@@ -9822,6 +9800,28 @@
         "Network (11 peers)",
         "Strategy Overlay",
         "FINRA SI 18.5%"
+      ],
+      "thesis": "GNN co-holding network propagation: 11 peer hedge funds hold convergent short/PUT positions",
+      "source": "Multi-Vector Inference"
+    },
+    {
+      "ticker": "HYG",
+      "name": "iShares iBoxx High Yield ETF",
+      "sector": "Fixed Income",
+      "weight": 0.01187,
+      "confidence": 75.3,
+      "rating": "MODERATE",
+      "prob_tier": "T3 • 50%",
+      "apply_factor": 0.5,
+      "type": "SHORT",
+      "instrument": "FUTURES / SWAP",
+      "putCall": null,
+      "raw_value_m": 1381.3,
+      "value_m": 690.7,
+      "signals": [
+        "Network (11 peers)",
+        "Strategy Overlay",
+        "FINRA SI 22.4%"
       ],
       "thesis": "GNN co-holding network propagation: 11 peer hedge funds hold convergent short/PUT positions",
       "source": "Multi-Vector Inference"
@@ -13861,8 +13861,8 @@
       "thesis": "Net directional 13F PUT short position ($659M notional disclosed in SEC filing)"
     },
     {
-      "ticker": "IAUM",
-      "name": "iShares Gold Trust Micro",
+      "ticker": "ETHB",
+      "name": "iShares Staked Ethereum Trust ETF",
       "sector": "Index",
       "weight": 0.01761,
       "confidence": 94.0,
@@ -13922,8 +13922,8 @@
       "thesis": "Credit spread-widening macro hedge & distressed debt portfolio tail protection"
     },
     {
-      "ticker": "IAUM",
-      "name": "iShares Gold Trust Micro",
+      "ticker": "ETHB",
+      "name": "iShares Staked Ethereum Trust ETF",
       "sector": "Index",
       "weight": 0.01308,
       "confidence": 78.0,
@@ -15522,8 +15522,8 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "IAUM",
-      "name": "iShares Gold Trust Micro",
+      "ticker": "ETHB",
+      "name": "iShares Staked Ethereum Trust ETF",
       "sector": "Index",
       "weight": 0.00999,
       "confidence": 78.0,
@@ -17189,8 +17189,8 @@
       "thesis": "Small-cap floating-rate debt & unprofitable benchmark short vs. high-quality large-cap longs"
     },
     {
-      "ticker": "IAUM",
-      "name": "iShares Gold Trust Micro",
+      "ticker": "ETHB",
+      "name": "iShares Staked Ethereum Trust ETF",
       "sector": "Index",
       "weight": 0.0013,
       "confidence": 94.0,
@@ -17886,8 +17886,8 @@
       "source": "Multi-Vector Inference"
     },
     {
-      "ticker": "IAUM",
-      "name": "iShares Gold Trust Micro",
+      "ticker": "ETHB",
+      "name": "iShares Staked Ethereum Trust ETF",
       "sector": "Index",
       "weight": 0.00292,
       "confidence": 94.0,
@@ -21170,8 +21170,8 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "MKTX",
-      "name": "Marketaxess Holdings INC",
+      "ticker": "MH",
+      "name": "Marketaxess Hldgs INC",
       "sector": "Other",
       "weight": 0.0058,
       "confidence": 78.0,
@@ -22907,8 +22907,8 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "MKTX",
-      "name": "Marketaxess Holdings INC",
+      "ticker": "MH",
+      "name": "Marketaxess Hldgs INC",
       "sector": "Other",
       "weight": 0.00942,
       "confidence": 78.0,
@@ -23109,8 +23109,8 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "IAUM",
-      "name": "iShares Gold Trust Micro",
+      "ticker": "ETHB",
+      "name": "iShares Staked Ethereum Trust ETF",
       "sector": "Index",
       "weight": 0.05092,
       "confidence": 95.0,
@@ -26852,8 +26852,8 @@
       "thesis": "Confirmed institutional long holding reported in SEC Form 13F-HR"
     },
     {
-      "ticker": "IAUM",
-      "name": "iShares Gold Trust Micro",
+      "ticker": "ETHB",
+      "name": "iShares Staked Ethereum Trust ETF",
       "sector": "Index",
       "weight": 0.02814,
       "confidence": 88.0,
